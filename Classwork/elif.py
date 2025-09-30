@@ -1,0 +1,10 @@
+x = 25
+
+if x > 20:
+    print ("x is greater than 25")
+
+elif x == 20:
+    print("x is equal to 20")
+
+else:
+    print("x is less than 20")
